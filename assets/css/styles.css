@@ -490,12 +490,28 @@ body.light-theme {
   border-radius: 1.25rem;
 }
 
+.company-title {
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+
 .skills__title {
   font-size: var(--normal-font-size);
   font-weight: var(--font-medium);
   color: var(--first-color);
   text-align: center;
-  margin-bottom: 1.5rem;
+  font-family: initial;
+  margin-bottom: 20px;
+  font-weight: bold;
+}
+
+.sub-title {
+  font-size: var(--small-font-size);
+  font-family: var(--body-font);
+  color: var(--text-color);
+  margin-top: 0.25rem;
+  font-family: initial;
+  text-align: left;
 }
 
 .skills__box {
@@ -1000,12 +1016,12 @@ body.light-theme {
   }
 
   .skills__content {
-    padding: 4rem 8.8rem;
+    padding: 4rem 1.5rem;
   }
 
   .skills__title {
     font-size: var(--h3-font-size);
-    margin-bottom: 1.5rem;
+    /* margin-bottom: 1.5rem; */
   }
 
   .skills__box {
@@ -1156,7 +1172,7 @@ body.light-theme {
   }
 
   .skills__title {
-    margin-bottom: 3.5rem;
+    /* margin-bottom: 3.5rem; */
   }
 
   .services__container {
